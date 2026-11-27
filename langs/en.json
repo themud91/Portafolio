@@ -48,6 +48,9 @@
     },
     "deckofpain": {
       "desc": "Workout app built around a deck of cards, inspired by the Deck of Pain. Vanilla JavaScript, timer and exercises customizable per suit, saved in the browser."
+    },
+    "kepris": {
+      "desc": "Tetris written from scratch in vanilla JavaScript with ES6 classes and ES modules, on a 2D canvas. Ghost piece, 7-bag randomizer, levels, FR/EN/ES interface and touch controls."
     }
   },
   "theme": { "dark": "Dark theme", "light": "Light theme" },

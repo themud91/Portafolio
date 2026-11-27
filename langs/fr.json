@@ -48,6 +48,9 @@
     },
     "deckofpain": {
       "desc": "Application d'entraînement avec un jeu de cartes, inspirée du Deck of Pain. JavaScript vanilla, minuterie et exercices personnalisables par couleur, sauvegardés dans le navigateur."
+    },
+    "kepris": {
+      "desc": "Tetris écrit de zéro en JavaScript vanilla avec classes ES6 et modules ES, sur canvas 2D. Pièce fantôme, sac de 7 pièces, niveaux, interface FR/EN/ES et commandes tactiles."
     }
   },
   "theme": { "dark": "Thème sombre", "light": "Thème clair" },
