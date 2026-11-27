@@ -4,6 +4,7 @@
     "experiencia": "Expérience",
     "proyectos": "Projets",
     "habilidades": "Compétences",
+    "certificaciones": "Certifications",
     "contacto": "Contact"
   },
   "hero": {
@@ -71,6 +72,10 @@
     "lang_fr": "Français",
     "lang_en": "Anglais",
     "lang_es": "Espagnol"
+  },
+  "cert": {
+    "titulo": "Certifications",
+    "securite": "Les bases de la sécurité des réseaux"
   },
   "contacto": { "titulo": "Contact" },
   "intereses": {
