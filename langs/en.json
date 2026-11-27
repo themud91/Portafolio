@@ -45,6 +45,9 @@
     },
     "flyconnectome": {
       "desc": "Interactive 3D visualizer of the fruit fly's real connectome, built from public data from the FlyWire project (Janelia/Google DeepMind/Cambridge). A Three.js exploration project, no AI training involved."
+    },
+    "deckofpain": {
+      "desc": "Workout app built around a deck of cards, inspired by the Deck of Pain. Vanilla JavaScript, timer and exercises customizable per suit, saved in the browser."
     }
   },
   "theme": { "dark": "Dark theme", "light": "Light theme" },

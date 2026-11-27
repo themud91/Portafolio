@@ -45,6 +45,9 @@
     },
     "flyconnectome": {
       "desc": "Visualizador 3D interactivo del connectoma real de la mosca de la fruta, a partir de datos públicos del proyecto FlyWire (Janelia/Google DeepMind/Cambridge). Proyecto de exploración de Three.js, sin entrenamiento de IA."
+    },
+    "deckofpain": {
+      "desc": "Aplicación de entrenamiento con baraja de cartas, inspirada en el Deck of Pain. JavaScript vanilla, cronómetro y ejercicios personalizables por palo, guardados en el navegador."
     }
   },
   "theme": { "dark": "Tema oscuro", "light": "Tema claro" },

@@ -45,6 +45,9 @@
     },
     "flyconnectome": {
       "desc": "Visualiseur 3D interactif du connectome réel de la drosophile, à partir des données publiques du projet FlyWire (Janelia/Google DeepMind/Cambridge). Projet d'exploration de Three.js, sans entraînement d'IA."
+    },
+    "deckofpain": {
+      "desc": "Application d'entraînement avec un jeu de cartes, inspirée du Deck of Pain. JavaScript vanilla, minuterie et exercices personnalisables par couleur, sauvegardés dans le navigateur."
     }
   },
   "theme": { "dark": "Thème sombre", "light": "Thème clair" },
