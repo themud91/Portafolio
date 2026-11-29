@@ -52,6 +52,9 @@
     },
     "kepris": {
       "desc": "Tetris écrit de zéro en JavaScript vanilla avec classes ES6 et modules ES, sur canvas 2D. Pièce fantôme, sac de 7 pièces, niveaux, interface FR/EN/ES et commandes tactiles."
+    },
+    "keyboardstudio": {
+      "desc": "Studio musical dans le navigateur, joué avec le clavier de l'ordinateur et la souris. 26 sons synthétisés par code avec Web Audio (FM, corde pincée, formants), séquenceur, enregistrement avec export WAV, entrée microphone et visuels 3D en Three.js. JavaScript vanilla, sans fichier audio."
     }
   },
   "theme": { "dark": "Thème sombre", "light": "Thème clair" },
