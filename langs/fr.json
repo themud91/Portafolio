@@ -54,6 +54,9 @@
     },
     "keyboardstudio": {
       "desc": "Studio musical dans le navigateur, joué avec le clavier de l'ordinateur et la souris. 26 sons synthétisés par code avec Web Audio (FM, corde pincée, formants), séquenceur, enregistrement avec export WAV, entrée microphone et visuels 3D en Three.js. JavaScript vanilla, sans fichier audio."
+    },
+    "lanmonitor": {
+      "desc": "Moniteur de réseau local avec tableau de bord web. Découvre les appareils du réseau, analyse leurs ports TCP ouverts, garde un historique et signale tout nouvel appareil ou nouveau port. Python (FastAPI, asyncio, SQLAlchemy), SQLite, Docker, interface FR/EN/ES. Pas de démo en ligne, car l'outil analyse le réseau où il s'exécute. Un mode démo local avec données simulées est inclus."
     }
   },
   "theme": { "dark": "Thème sombre", "light": "Thème clair" },
