@@ -82,6 +82,53 @@ function initMobileMenu() {
   });
 }
 
+// Mouvement reduit : respecte la preference du systeme, sauf avec ?anim dans l'adresse (pour tester)
+function motionReduite() {
+  const force = new URLSearchParams(window.location.search).has('anim');
+  return !force && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+// Cartes projets : inclinaison 3D et lueur qui suivent la souris
+function initCardTilt() {
+  if (motionReduite()) {
+    return;
+  }
+  const cards = document.querySelectorAll('.project-card');
+  cards.forEach((card) => {
+    card.addEventListener('mousemove', (event) => {
+      const rect = card.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      card.style.setProperty('--rx', ((y / rect.height) - 0.5) * -8 + 'deg');
+      card.style.setProperty('--ry', ((x / rect.width) - 0.5) * 8 + 'deg');
+      card.style.setProperty('--mx', x + 'px');
+      card.style.setProperty('--my', y + 'px');
+    });
+    card.addEventListener('mouseleave', () => {
+      card.style.setProperty('--rx', '0deg');
+      card.style.setProperty('--ry', '0deg');
+    });
+  });
+}
+
+// Fond reseau Three.js : charge a la demande, seulement sur grand ecran
+function initNetworkBackground() {
+  const section = document.getElementById('proyectos');
+  const mobile = window.matchMedia('(max-width: 640px)').matches;
+  if (!section || motionReduite() || mobile) {
+    return;
+  }
+  const observer = new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting) {
+      observer.disconnect();
+      import('./network.js')
+        .then((module) => module.initNetwork(section))
+        .catch(() => {});
+    }
+  }, { rootMargin: '300px' });
+  observer.observe(section);
+}
+
 // Initialisation
 document.addEventListener('DOMContentLoaded', () => {
   const savedLang = localStorage.getItem(STORAGE_LANG) || DEFAULT_LANG;
@@ -91,6 +138,8 @@ document.addEventListener('DOMContentLoaded', () => {
   applyTheme(savedTheme);
   initScrollReveal();
   initMobileMenu();
+  initCardTilt();
+  initNetworkBackground();
 
   document.getElementById('lang-switch').addEventListener('change', (event) => {
     loadLanguage(event.target.value);
