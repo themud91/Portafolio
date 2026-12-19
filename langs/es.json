@@ -47,7 +47,7 @@
       "desc": "Visualizador 3D interactivo del connectoma real de la mosca de la fruta, a partir de datos públicos del proyecto FlyWire (Janelia/Google DeepMind/Cambridge). Proyecto de exploración de Three.js, sin entrenamiento de IA."
     },
     "deckofpain": {
-      "desc": "Aplicación de entrenamiento con baraja de cartas, inspirada en el Deck of Pain. JavaScript vanilla, cronómetro y ejercicios personalizables por palo, guardados en el navegador."
+      "desc": "Aplicación de entrenamiento con baraja de cartas, inspirada en el Deck of Pain. Versión web en JavaScript vanilla y app Android nativa en Flutter y Dart, con cronómetro, ejercicios personalizables por palo e historial de sesiones."
     },
     "kepris": {
       "desc": "Tetris escrito desde cero en JavaScript vanilla con clases ES6 y módulos ES, sobre canvas 2D. Pieza fantasma, bolsa de 7 piezas, niveles, interfaz FR/EN/ES y controles táctiles."

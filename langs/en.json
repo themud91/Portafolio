@@ -47,7 +47,7 @@
       "desc": "Interactive 3D visualizer of the fruit fly's real connectome, built from public data from the FlyWire project (Janelia/Google DeepMind/Cambridge). A Three.js exploration project, no AI training involved."
     },
     "deckofpain": {
-      "desc": "Workout app built around a deck of cards, inspired by the Deck of Pain. Vanilla JavaScript, timer and exercises customizable per suit, saved in the browser."
+      "desc": "Workout app built around a deck of cards, inspired by the Deck of Pain. Web version in vanilla JavaScript and native Android app in Flutter and Dart, with timer, exercises customizable per suit and workout history."
     },
     "kepris": {
       "desc": "Tetris written from scratch in vanilla JavaScript with ES6 classes and ES modules, on a 2D canvas. Ghost piece, 7-bag randomizer, levels, FR/EN/ES interface and touch controls."

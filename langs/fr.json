@@ -47,7 +47,7 @@
       "desc": "Visualiseur 3D interactif du connectome réel de la drosophile, à partir des données publiques du projet FlyWire (Janelia/Google DeepMind/Cambridge). Projet d'exploration de Three.js, sans entraînement d'IA."
     },
     "deckofpain": {
-      "desc": "Application d'entraînement avec un jeu de cartes, inspirée du Deck of Pain. JavaScript vanilla, minuterie et exercices personnalisables par couleur, sauvegardés dans le navigateur."
+      "desc": "Application d'entraînement avec un jeu de cartes, inspirée du Deck of Pain. Version web en JavaScript vanilla et application Android native en Flutter et Dart, avec minuterie, exercices personnalisables par couleur et historique des séances."
     },
     "kepris": {
       "desc": "Tetris écrit de zéro en JavaScript vanilla avec classes ES6 et modules ES, sur canvas 2D. Pièce fantôme, sac de 7 pièces, niveaux, interface FR/EN/ES et commandes tactiles."
