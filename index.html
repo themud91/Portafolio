@@ -6,7 +6,7 @@
   <title data-i18n="meta.title">Guillermo Perez | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=2">
   <link rel="icon" type="image/png" href="assets/favicon.png">
 </head>
 <body>
@@ -71,55 +71,15 @@
 
     <section id="proyectos" class="reveal">
       <h2 data-i18n="proy.titulo">Projets</h2>
-      <article class="project-card">
-        <div class="project-media" aria-hidden="true"></div>
-        <h3>LAN Monitor</h3>
-        <ul class="project-tags"><li>Python</li><li>FastAPI</li><li>asyncio</li><li>SQLAlchemy</li><li>SQLite</li><li>Docker</li></ul>
-        <p data-i18n="proy.lanmonitor.desc">Moniteur de réseau local avec tableau de bord web. Découvre les appareils du réseau, analyse leurs ports TCP ouverts, garde un historique et signale tout nouvel appareil ou nouveau port. Python (FastAPI, asyncio, SQLAlchemy), SQLite, Docker, interface FR/EN/ES. Pas de démo en ligne, car l'outil analyse le réseau où il s'exécute. Un mode démo local avec données simulées est inclus.</p>
+      <h3 class="project-category" data-i18n="proy.cat.web">Applications web</h3>
+      <article class="project-card featured">
+        <div class="project-media"><img src="assets/projects/cineapp.jpg" alt="" loading="lazy"></div>
+        <h3>CineApp</h3>
+        <ul class="project-tags"><li>Django</li><li>.NET 8</li><li>Render</li></ul>
+        <p data-i18n="proy.cineapp.desc">Django + API .NET 8. Catalogue, salles, achat de billets de bout en bout, e-mail transactionnel. En ligne.</p>
         <div class="project-links">
-          <a href="https://github.com/themud91/lan-monitor" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </article>
-      <article class="project-card">
-        <div class="project-media"><img src="assets/projects/keyboardstudio.jpg" alt="" loading="lazy"></div>
-        <h3>Keyboard Studio</h3>
-        <ul class="project-tags"><li>JavaScript</li><li>Web Audio</li><li>Three.js</li></ul>
-        <p data-i18n="proy.keyboardstudio.desc">Studio musical dans le navigateur, joué avec le clavier de l'ordinateur et la souris. 26 sons synthétisés par code avec Web Audio (FM, corde pincée, formants), séquenceur, enregistrement avec export WAV, entrée microphone et visuels 3D en Three.js. JavaScript vanilla, sans fichier audio.</p>
-        <div class="project-links">
-          <a href="https://themud91.github.io/music-producer/" target="_blank" rel="noopener">Demo</a>
-          <a href="https://github.com/themud91/music-producer" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </article>
-      <article class="project-card">
-        <div class="project-media"><img src="assets/projects/kepris.jpg" alt="" loading="lazy"></div>
-        <h3>Kepris</h3>
-        <ul class="project-tags"><li>JavaScript</li><li>Canvas 2D</li><li>Modules ES</li></ul>
-        <p data-i18n="proy.kepris.desc">Tetris écrit de zéro en JavaScript vanilla avec classes ES6 et modules ES, sur canvas 2D. Pièce fantôme, sac de 7 pièces, niveaux, interface FR/EN/ES et commandes tactiles.</p>
-        <div class="project-links">
-          <a href="https://themud91.github.io/kepris-game/" target="_blank" rel="noopener">Demo</a>
-          <a href="https://github.com/themud91/kepris-game" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </article>
-      <article class="project-card">
-        <div class="project-media"><img src="assets/projects/deckofpain.jpg" alt="" loading="lazy"></div>
-        <h3>The Deck of Pain</h3>
-        <ul class="project-tags"><li>JavaScript</li><li>Flutter</li><li>Dart</li></ul>
-        <p data-i18n="proy.deckofpain.desc">Application d'entraînement avec un jeu de cartes, inspirée du Deck of Pain. Version web en JavaScript vanilla et application Android native en Flutter et Dart, avec minuterie, exercices personnalisables par couleur et historique des séances.</p>
-        <div class="project-links">
-          <a href="https://themud91.github.io/deck-of-pain91/" target="_blank" rel="noopener">Demo</a>
-          <a href="https://github.com/themud91/DOP-flutter/releases/latest" target="_blank" rel="noopener">APK Android</a>
-          <a href="https://github.com/themud91/deck-of-pain91" target="_blank" rel="noopener">GitHub Web</a>
-          <a href="https://github.com/themud91/DOP-flutter" target="_blank" rel="noopener">GitHub Flutter</a>
-        </div>
-      </article>
-      <article class="project-card">
-        <div class="project-media"><img src="assets/projects/fly.jpg" alt="" loading="lazy"></div>
-        <h3>Fly Connectome Visualizer</h3>
-        <ul class="project-tags"><li>Three.js</li><li>Vite</li></ul>
-        <p data-i18n="proy.flyconnectome.desc">Visualiseur 3D interactif du connectome réel de la drosophile, à partir des données publiques du projet FlyWire (Janelia/Google DeepMind/Cambridge). Projet d'exploration de Three.js, sans entraînement d'IA.</p>
-        <div class="project-links">
-          <a href="https://themud91.github.io/fly-connectome-visualizer/" target="_blank" rel="noopener">Demo</a>
-          <a href="https://github.com/themud91/fly-connectome-visualizer" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://cineapp-cmad.onrender.com" target="_blank" rel="noopener">Demo</a>
+          <a href="https://github.com/themud91/cineApp" target="_blank" rel="noopener">GitHub</a>
         </div>
       </article>
       <article class="project-card">
@@ -133,6 +93,54 @@
         </div>
       </article>
       <article class="project-card">
+        <div class="project-media"><img src="assets/projects/fly.jpg" alt="" loading="lazy"></div>
+        <h3>Fly Connectome Visualizer</h3>
+        <ul class="project-tags"><li>Three.js</li><li>Vite</li></ul>
+        <p data-i18n="proy.flyconnectome.desc">Visualiseur 3D interactif du connectome réel de la drosophile, à partir des données publiques du projet FlyWire (Janelia/Google DeepMind/Cambridge). Projet d'exploration de Three.js, sans entraînement d'IA.</p>
+        <div class="project-links">
+          <a href="https://themud91.github.io/fly-connectome-visualizer/" target="_blank" rel="noopener">Demo</a>
+          <a href="https://github.com/themud91/fly-connectome-visualizer" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="project-media"><img src="assets/projects/deckofpain.jpg" alt="" loading="lazy"></div>
+        <h3>The Deck of Pain</h3>
+        <ul class="project-tags"><li>JavaScript</li></ul>
+        <p data-i18n="proy.deckofpain.desc">Application d'entraînement avec un jeu de cartes, inspirée du Deck of Pain. JavaScript vanilla, avec minuterie, exercices personnalisables par couleur et historique des séances.</p>
+        <div class="project-links">
+          <a href="https://themud91.github.io/deck-of-pain91/" target="_blank" rel="noopener">Demo</a>
+          <a href="https://github.com/themud91/deck-of-pain91" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <h3 class="project-category" data-i18n="proy.cat.mobile">Applications mobiles</h3>
+      <article class="project-card">
+        <div class="project-media"><img src="assets/projects/barbellcalc.jpg" alt="" loading="lazy"></div>
+        <h3>Barbell Calc</h3>
+        <ul class="project-tags"><li>Flutter</li><li>Dart</li><li>Android</li></ul>
+        <p data-i18n="proy.barbellcalc.desc">Calculateur de charge de barre pour Android en Flutter et Dart. Mode chargement disque par disque et mode cible qui trouve la combinaison exacte, ou la plus proche, par programmation dynamique avec le moins de disques possible. Total en livres et en kilos.</p>
+      </article>
+      <article class="project-card">
+        <div class="project-media"><img src="assets/projects/deckofpain.jpg" alt="" loading="lazy"></div>
+        <h3>The Deck of Pain</h3>
+        <ul class="project-tags"><li>Flutter</li><li>Dart</li><li>Android</li></ul>
+        <p data-i18n="proy.deckofpainmobile.desc">Version Android native de The Deck of Pain en Flutter et Dart, avec minuterie, exercices personnalisables par couleur et historique des séances.</p>
+        <div class="project-links">
+          <a href="https://github.com/themud91/DOP-flutter/releases/latest" target="_blank" rel="noopener">APK Android</a>
+          <a href="https://github.com/themud91/DOP-flutter" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <h3 class="project-category" data-i18n="proy.cat.jeux">Jeux</h3>
+      <article class="project-card">
+        <div class="project-media"><img src="assets/projects/kepris.jpg" alt="" loading="lazy"></div>
+        <h3>Kepris</h3>
+        <ul class="project-tags"><li>JavaScript</li><li>Canvas 2D</li><li>Modules ES</li></ul>
+        <p data-i18n="proy.kepris.desc">Tetris écrit de zéro en JavaScript vanilla avec classes ES6 et modules ES, sur canvas 2D. Pièce fantôme, sac de 7 pièces, niveaux, interface FR/EN/ES et commandes tactiles.</p>
+        <div class="project-links">
+          <a href="https://themud91.github.io/kepris-game/" target="_blank" rel="noopener">Demo</a>
+          <a href="https://github.com/themud91/kepris-game" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <article class="project-card">
         <div class="project-media"><img src="assets/projects/pacmonk.jpg" alt="" loading="lazy"></div>
         <h3>Pac-Monk</h3>
         <ul class="project-tags"><li>JavaScript</li><li>Classes ES6</li><li>Canvas</li></ul>
@@ -140,6 +148,27 @@
         <div class="project-links">
           <a href="https://themud91.github.io/pack-monk-game/" target="_blank" rel="noopener">Demo</a>
           <a href="https://github.com/themud91/pack-monk-game" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <h3 class="project-category" data-i18n="proy.cat.musique">Musique</h3>
+      <article class="project-card">
+        <div class="project-media"><img src="assets/projects/keyboardstudio.jpg" alt="" loading="lazy"></div>
+        <h3>Keyboard Studio</h3>
+        <ul class="project-tags"><li>JavaScript</li><li>Web Audio</li><li>Three.js</li></ul>
+        <p data-i18n="proy.keyboardstudio.desc">Studio musical dans le navigateur, joué avec le clavier de l'ordinateur et la souris. 26 sons synthétisés par code avec Web Audio (FM, corde pincée, formants), séquenceur, enregistrement avec export WAV, entrée microphone et visuels 3D en Three.js. JavaScript vanilla, sans fichier audio.</p>
+        <div class="project-links">
+          <a href="https://themud91.github.io/music-producer/" target="_blank" rel="noopener">Demo</a>
+          <a href="https://github.com/themud91/music-producer" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </article>
+      <h3 class="project-category" data-i18n="proy.cat.reseau">Réseau et sécurité</h3>
+      <article class="project-card">
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>LAN Monitor</h3>
+        <ul class="project-tags"><li>Python</li><li>FastAPI</li><li>asyncio</li><li>SQLAlchemy</li><li>SQLite</li><li>Docker</li></ul>
+        <p data-i18n="proy.lanmonitor.desc">Moniteur de réseau local avec tableau de bord web. Découvre les appareils du réseau, analyse leurs ports TCP ouverts, garde un historique et signale tout nouvel appareil ou nouveau port. Python (FastAPI, asyncio, SQLAlchemy), SQLite, Docker, interface FR/EN/ES. Pas de démo en ligne, car l'outil analyse le réseau où il s'exécute. Un mode démo local avec données simulées est inclus.</p>
+        <div class="project-links">
+          <a href="https://github.com/themud91/lan-monitor" target="_blank" rel="noopener">GitHub</a>
         </div>
       </article>
       <article class="project-card">
@@ -150,16 +179,6 @@
         <div class="project-links">
           <a href="https://themud91.github.io/English/" target="_blank" rel="noopener">Demo</a>
           <a href="https://github.com/themud91/English" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </article>
-      <article class="project-card featured">
-        <div class="project-media"><img src="assets/projects/cineapp.jpg" alt="" loading="lazy"></div>
-        <h3>CineApp</h3>
-        <ul class="project-tags"><li>Django</li><li>.NET 8</li><li>Render</li></ul>
-        <p data-i18n="proy.cineapp.desc">Django + API .NET 8. Catalogue, salles, achat de billets de bout en bout, e-mail transactionnel. En ligne.</p>
-        <div class="project-links">
-          <a href="https://cineapp-cmad.onrender.com" target="_blank" rel="noopener">Demo</a>
-          <a href="https://github.com/themud91/cineApp" target="_blank" rel="noopener">GitHub</a>
         </div>
       </article>
     </section>

@@ -47,7 +47,20 @@
       "desc": "Interactive 3D visualizer of the fruit fly's real connectome, built from public data from the FlyWire project (Janelia/Google DeepMind/Cambridge). A Three.js exploration project, no AI training involved."
     },
     "deckofpain": {
-      "desc": "Workout app built around a deck of cards, inspired by the Deck of Pain. Web version in vanilla JavaScript and native Android app in Flutter and Dart, with timer, exercises customizable per suit and workout history."
+      "desc": "Workout app built around a deck of cards, inspired by the Deck of Pain. Vanilla JavaScript, with timer, exercises customizable per suit and workout history."
+    },
+    "deckofpainmobile": {
+      "desc": "Native Android version of The Deck of Pain in Flutter and Dart, with timer, exercises customizable per suit and workout history."
+    },
+    "barbellcalc": {
+      "desc": "Barbell load calculator for Android in Flutter and Dart. Load mode plate by plate and target mode that finds the exact combination, or the closest one, through dynamic programming with the fewest plates. Total in pounds and kilograms."
+    },
+    "cat": {
+      "web": "Web applications",
+      "mobile": "Mobile apps",
+      "jeux": "Games",
+      "musique": "Music",
+      "reseau": "Network and security"
     },
     "kepris": {
       "desc": "Tetris written from scratch in vanilla JavaScript with ES6 classes and ES modules, on a 2D canvas. Ghost piece, 7-bag randomizer, levels, FR/EN/ES interface and touch controls."

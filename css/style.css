@@ -278,6 +278,13 @@ section h2 {
   margin-bottom: 0.5rem;
 }
 
+/* Sous-titre de categorie, sur toute la largeur de la grille */
+.project-category {
+  grid-column: 1 / -1;
+  margin-top: 1rem;
+  color: var(--accent);
+}
+
 /* Canvas Three.js (js/network.js), pleine largeur derriere les cartes */
 .network-bg {
   position: absolute;
