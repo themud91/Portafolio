@@ -92,7 +92,8 @@
     "lang_es": "Español"
   },
   "cert": {
-    "titulo": "Certificaciones"
+    "titulo": "Certificaciones",
+    "cyber": "Ciberseguridad (Cisco Networking Academy)"
   },
   "contacto": { "titulo": "Contacto" },
   "intereses": {
